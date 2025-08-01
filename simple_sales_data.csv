@@ -1,0 +1,21 @@
+Order ID,Date,Region,Product,Sales,Quantity
+ORD001,2023-01-01,North,Laptop,500,2
+ORD002,2023-01-16,South,Mobile,300,3
+ORD003,2023-01-31,East,Tablet,200,1
+ORD004,2023-02-15,West,Headphones,150,4
+ORD005,2023-03-02,North,Laptop,600,2
+ORD006,2023-03-17,South,Laptop,400,5
+ORD007,2023-04-01,East,Mobile,250,2
+ORD008,2023-04-16,West,Tablet,100,3
+ORD009,2023-05-01,North,Headphones,700,1
+ORD010,2023-05-16,South,Laptop,350,4
+ORD011,2023-05-31,East,Laptop,450,2
+ORD012,2023-06-15,West,Mobile,220,3
+ORD013,2023-06-30,North,Tablet,180,1
+ORD014,2023-07-15,South,Headphones,120,4
+ORD015,2023-07-30,East,Laptop,550,2
+ORD016,2023-08-14,West,Laptop,310,5
+ORD017,2023-08-29,North,Mobile,270,2
+ORD018,2023-09-13,South,Tablet,160,3
+ORD019,2023-09-28,East,Headphones,620,1
+ORD020,2023-10-13,West,Laptop,390,4
