@@ -1,4 +1,5 @@
 📊 Sales Data Analysis 
+
 🔹 Project Overview
 This is a beginner-friendly Tableau project that analyzes a small sales dataset.
 The goal is to practice building basic charts and dashboards without using advanced KPI cards or complex calculations.
